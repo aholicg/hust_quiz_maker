@@ -19,7 +19,7 @@
         "id": "xltth-ck20231-q001",
         "type": "single_choice",
         "question": {
-          "text": "Cho hai tín hiệu $x_1(n)=\\left(\\tfrac{1}{2}\\right)^n u(n)$ và $x_2(n)=3^n u(n)$. Phát biểu nào sau đây là đúng về hai tín hiệu?",
+          "text": "Cho hai tín hiệu $x_1(n)=\\left(\\tfrac{1}{2}\\right)^n u(n)$ và $x_2(n)=2^n u(n)$. Phát biểu nào sau đây là đúng về hai tín hiệu?",
           "images": []
         },
         "choices": [
@@ -46,7 +46,7 @@
           ]
         },
         "explanation": {
-          "text": "### Đáp án\n**B. Tín hiệu $x_1(n)$ bị chặn, tín hiệu $x_2(n)$ không bị chặn**\n\n### Lời giải từng bước\nTín hiệu bị chặn nếu tồn tại $M$ để $|x(n)|\\le M$ với mọi $n$.\n\n$|x_1(n)|=(1/2)^n\\le 1$ với mọi $n\\ge0$ ⇒ bị chặn.\n\n$|x_2(n)|=3^n\\to\\infty$ ⇒ không bị chặn.\n\n### Phân tích từng lựa chọn\n**A – Sai.** $x_2$ tăng vô hạn.\n**B – Đúng.** $x_1$ bị chặn bởi 1, $x_2$ không bị chặn.\n**C – Sai.** Đảo ngược kết luận.\n**D – Sai.** $x_1$ vẫn bị chặn.\n\n### Điểm dễ nhầm\n$|a|<1$ ⇒ $a^n u(n)$ bị chặn; $|a|>1$ ⇒ không bị chặn (và không có DTFT).\n\n### Nguồn\n- **Xử lý tín hiệu - cuối kì 20231.pdf trang 1** (mục `Question #cfdc1e`): nguyên văn đề và 4 phương án.\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (tài liệu tham khảo mà bộ slide IT4172 dẫn ở trang cuối mỗi bài).",
+          "text": "### Đáp án\n**B. Tín hiệu $x_1(n)$ bị chặn, tín hiệu $x_2(n)$ không bị chặn**\n\n### Lời giải từng bước\nTín hiệu bị chặn nếu tồn tại $M$ để $|x(n)|\\le M$ với mọi $n$.\n\n$|x_1(n)|=(1/2)^n\\le 1$ với mọi $n\\ge0$ ⇒ bị chặn.\n\n$|x_2(n)|=2^n\\to\\infty$ ⇒ không bị chặn.\n\n### Phân tích từng lựa chọn\n**A – Sai.** $x_2$ tăng vô hạn.\n**B – Đúng.** $x_1$ bị chặn bởi 1, $x_2$ không bị chặn.\n**C – Sai.** Đảo ngược kết luận.\n**D – Sai.** $x_1$ vẫn bị chặn.\n\n### Điểm dễ nhầm\n$|a|<1$ ⇒ $a^n u(n)$ bị chặn; $|a|>1$ ⇒ không bị chặn (và không có DTFT).\n\n### Nguồn\n- **Xử lý tín hiệu - cuối kì 20231.pdf trang 1** (mục `Question #cfdc1e`): nguyên văn đề và 4 phương án.\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (tài liệu tham khảo mà bộ slide IT4172 dẫn ở trang cuối mỗi bài).",
           "images": []
         },
         "tags": [
